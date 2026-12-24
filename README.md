@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!-- <img src="./pikachu.png" width="320" alt="Pikachu tipping a cap"> -->
+<img src="./pikachu.jpg" width="320" alt="Pikachu tipping a cap">
 
 # 💫 About Me
 
